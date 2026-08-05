@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频脚本与分镜策划"
+  short_description: "生成可确认的视频脚本、镜头时长、画面动作运镜及素材需求"
+  default_prompt: "使用 $plan-video-script-storyboard 根据我的目标和素材策划视频脚本与文字分镜。"

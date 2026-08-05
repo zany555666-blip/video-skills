@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考视频拆解"
+  short_description: "提取参考视频结构、节奏、镜头语言并输出可追溯分析结果"
+  default_prompt: "使用 $analyze-reference-video 拆解这条参考视频并输出带时间轴的分析。"

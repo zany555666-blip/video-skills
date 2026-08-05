@@ -1,0 +1,4 @@
+interface:
+  display_name: "音频字幕包装"
+  short_description: "为已有视频生成字幕、旁白、配乐和品牌包装并完成本地混音渲染"
+  default_prompt: "使用 $package-video-audio-subtitles 为这条视频添加字幕、旁白和配乐包装。"

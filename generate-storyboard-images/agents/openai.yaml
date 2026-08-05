@@ -1,0 +1,4 @@
+interface:
+  display_name: "分镜图片生成"
+  short_description: "根据已确认分镜规划并记录逐镜首帧和尾帧图片生成结果"
+  default_prompt: "使用 $generate-storyboard-images 根据已确认分镜生成逐镜首帧和尾帧图片。"

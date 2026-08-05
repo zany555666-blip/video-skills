@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频拼接"
+  short_description: "规范化并按时间线拼接已有视频片段，输出可验证的原始长视频"
+  default_prompt: "使用 $assemble-video 按确认的镜头顺序拼接这些视频片段。"
